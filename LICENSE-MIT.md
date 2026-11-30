@@ -7,7 +7,7 @@ artwork, audio, text, or episode material (see LICENSE.md for the map).
 
 MIT License
 
-Copyright (c) 2026 ~C4Chaos
+Copyright (c) 2026 ~C4Chaos (A Centaur Production)
 
 Permission is hereby granted, free of charge, to any person obtaining
 a copy of this software and associated documentation files (the
@@ -32,3 +32,5 @@ SOFTWARE.
 ---
 *Standard MIT text, unmodified. Adopted 2026-11-20 under
 the author's licensing split mirroring [Yellow Rav3n](https://github.com/c4chaos-io/yellow-rav3n) (see LICENSE.md).*
+
+*Banner line added 2026-11-29; terms unchanged.*

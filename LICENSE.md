@@ -14,6 +14,12 @@ When this map and a layer file disagree, the layer file
 for that material governs, and flag the disagreement to
 the author; do not silently pick one.
 
+**Rights holder: ~C4Chaos.** This work is a Centaur Production —
+that is its production banner, not its rights holder. Copyright and
+trademarks rest with ~C4Chaos; if Centaur Production becomes a legal
+entity, rights move to it by a single documented assignment, and
+these files will be updated to say so.
+
 ## The layers
 
 1. **Core IP — All Rights Reserved** ([`LICENSE-ARR.md`](LICENSE-ARR.md))
@@ -82,3 +88,5 @@ Forking is a GitHub platform mechanic, not a license.
 *Adopted by the author, 2026-11-20, mirroring the Yellow
 Rav3n split adopted 2026-10-21 and the Centaur Club split
 adopted 2026-11-17. Not legal advice.*
+
+*Banner line added 2026-11-29; terms unchanged.*

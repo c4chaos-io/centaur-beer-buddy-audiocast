@@ -1,6 +1,6 @@
 # License — Core IP, All Rights Reserved
 
-Copyright © 2026 ~C4Chaos. All rights reserved.
+Copyright © 2026 ~C4Chaos (A Centaur Production). All rights reserved.
 
 Centaur Beer Buddy Audiocast, its name, Fluffy's likeness,
 design, and voice, all audio summaries and player clips,
@@ -48,3 +48,5 @@ for the same reasons stated for Yellow Rav3n: to protect
 the work from being messed up, and to protect the
 artisans' hard work and IP in an age where anyone can
 rip off anyone.*
+
+*Banner line added 2026-11-29; terms unchanged.*
