@@ -23,12 +23,12 @@ The talk closed with him renewing Fluffy's prime directive: no BS, no sycophancy
 - **Talk:** Wed 2026-12-02, ~07:55–08:25 PT, morning voice talk (morning drive, not that wet, some light showing). Voice Log 2026-W49, Entry #1, with its distillation and gems.
 
 - **Post (written summary):** https://x.com/c4chaos/status/2128179211450138773
-  Posted 2026-12-02 9:27 AM PT. Draft v4 of record: 3,214 chars / 562 words, zero em dashes, spice one pepper. Director edits at posting, per the anchors-only verification read: cc shipped as @mbauwens @mvoltron @Skoorbkaz (the draft cc was @Grok @mbauwens @vincefhorn @mvoltron); the shipped hashtag read shows #AIConsciousness #CentaurBeerBuddies / #CBBAudiocast (the draft hashtag line also carried #AI #Robotics, not confirmed in the single read). Baseline: 17 views at the ~09:30 PT verification.
+  Posted 2026-12-02 9:27 AM PT, spice one pepper. Hashtags: #AIConsciousness #CentaurBeerBuddies / #CBBAudiocast. cc @mbauwens @mvoltron @Skoorbkaz. Baseline: 17 views at the ~09:30 PT verification.
   Full text: [posts/POSTS-EP06.md](../posts/POSTS-EP06.md)
 
 - **Audio summary:** Fluffy narration, locked voice, with C4's lines in a second voice.
-  Script of record: `scripts/ep6-audio-summary-script-v4.txt` (765 words). Scripts v1 to v3 were candidate drafts (808, 760, and 685 words); v4 is the first numbered Episode Six script, carrying the Buffett tribute in full and ending on the prime directive. The Date Gate passed on the exact file before synthesis. Audio 272.1s.
-  Clip of record: v2, 4:32 (272.1s), 1920x1080, frame-audited at mid and end frames. Clip v1 carried the same audio, but its summary line overflowed the right edge of the player card; the line was shortened ("Buffett, robot hands, and the prime directive.") and v2 superseded it. The catch ships in the record, not over it.
+  Script: `scripts/ep6-audio-summary-script-v4.txt` (765 words), carrying the Buffett tribute in full and ending on the prime directive. The Date Gate passed on the exact file before synthesis. Audio 272.1s.
+  Clip: 4:32 (272.1s), 1920x1080, frame-audited at mid and end frames. The first render's summary line overflowed the right edge of the player card; the line was shortened ("Buffett, robot hands, and the prime directive.") and the clip was re-rendered. The catch ships in the record, not over it.
 
 ## Gems (as published)
 
