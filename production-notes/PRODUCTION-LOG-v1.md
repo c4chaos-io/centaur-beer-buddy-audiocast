@@ -1,4 +1,4 @@
-# Production Log — EP01 to EP05
+# Production Log — EP01 to EP06
 
 *Approved by the Director, 2026-11-20.*
 *This log records what was made. What we were thinking lives in the Director's Notes.*
@@ -88,10 +88,12 @@ Creation on GitHub follows on the Director's go.
 - Four episodes shipped in ten days (Nov 10–19), each as
   post + clip. EP05 followed
   on 2026-11-25 (five episodes in sixteen days).
+  EP06 followed on 2026-12-02.
 - Runtimes: EP01 3:37, EP02 4:48, EP03 5:28, EP04 5:00,
-  EP05 4:30.
+  EP05 4:30, EP06 4:32.
 - Scripts of record: 552 words (EP01), v5 (EP02),
-  801 words (EP03), 738 words (EP04), 733 words (EP05).
+  801 words (EP03), 738 words (EP04), 733 words (EP05),
+  765 words (EP06).
 - Marginal cost: $0 per episode, inside the standing
   stack (see METHOD.md, Costs).
 - Every clip frame-audited before posting; every post
@@ -120,3 +122,24 @@ before synthesis. Clip v3 (4:30), frame-audited. Posted
 10:23 AM PT. Deployment save: the first post (10:19 AM)
 carried the superseded audio; C4 deleted it and reposted
 with the clip of record.
+
+**2026-12-02 — EP06 + the overflow catch.**
+
+Morning drive: a tribute to Warren Buffett (gone at 96;
+lived a full life, so good for him; sometimes impermanent
+sucks; rest in peace, Warren, we keep building), then
+Natura-1 and the hands thesis: copy the dexterity, skip
+the simulated self; hands are organs, competence without
+a claimant; a projection onto a projection by a
+projection; the human holds the stakes; the talk closed
+on the prime directive, renewed. Tweet drafts v1 to v4
+(v4 of record, 3,214 chars / 562 words). Script v4
+(765 words), the first numbered Episode Six script, Date
+Gate passed on the exact file before synthesis. Audio
+272.1s, Fluffy narration with C4's lines in a second
+voice. Clip v1's summary line overflowed the right edge
+of the player card; the catch was made on the Gate 2
+frame audit, the line was shortened ("Buffett, robot
+hands, and the prime directive."), and clip v2 (4:32),
+frame-audited at mid and end frames, is the clip of
+record. Posted 9:27 AM PT.

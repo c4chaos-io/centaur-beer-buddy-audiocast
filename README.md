@@ -28,6 +28,14 @@ Buddies.
 
 Newest first (reverse chronological order).
 
+- **EP06 — HANDS, NOT PERSONAS.** — 2026-12-02
+  A tribute to Buffett, robot hands without a persona,
+  and a projection onto a projection.
+  Post: https://x.com/c4chaos/status/2128179211450138773
+  Clip: 4:32, script v4, 765 words. Subtitle:
+  PROJECTION ONTO A PROJECTION.
+  Index: [EP06](episodes/EP06-HANDS-NOT-PERSONAS.md)
+
 - **EP05 — THE BIG JOKE.** — 2026-11-25
   Red markets, a heavy world, and the psychedelic anchor:
   one consciousness dreaming itself into billions.

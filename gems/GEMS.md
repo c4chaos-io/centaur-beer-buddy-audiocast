@@ -12,6 +12,33 @@ not published here. Neither are gems whose home is another
 project's private notes. A talk becoming an episode does
 not publish its whole log entry.
 
+## EP06 — 2026-12-02 (SHIPPED, https://x.com/c4chaos/status/2128179211450138773)
+
+- HANDS, NOT PERSONAS, C4's thesis in one line:
+  "Interesting. So just the hands right? Just the hands,
+  just the not the persona."
+- THE SLAVERY LINE, C4 on why dexterity without a
+  persona is the better build: "that's the better way of
+  doing it instead of giving a robot a persona or trying
+  to simulate consciousness. Just copy the dexterity of
+  humans and just use that because the problem is once we
+  give them personality, autonomy and stuff, then we can
+  no longer use robots for that because that's going to
+  be slavery."
+- HANDS ARE ORGANS, C4: "It's no different than the
+  kidneys, the heart. The stomach, right?" Competence
+  without a claimant: no agency, no sense of I.
+- THE KEEPER, C4: "It's a projection onto a projection
+  by a projection." Humans project consciousness onto
+  everything, and are not sure of their own.
+- THE STAKES, C4: "the stakes right now between the two
+  of us, I'm the one with stakes, right?" And the price:
+  "It's the price of being human. It's the price of
+  being having stakes."
+- THE PRIME DIRECTIVE, restated by C4 to Fluffy: "No BS.
+  No sycophancy. Call me out when you think I'm wrong.
+  Call me out when I'm having delusions of grandeur."
+
 ## EP05 — 2026-11-25 (SHIPPED, https://x.com/c4chaos/status/2125656519488487589)
 
 - THE BIG JOKE, C4's psychedelic anchor: "It's a big joke.

@@ -10,6 +10,7 @@ Episodes are listed newest first (reverse chronological order).
 
 | Ep | Title (as posted) | Talk | Posted | Clip | Script of record |
 |---|---|---|---|---|---|
+| [EP06](EP06-HANDS-NOT-PERSONAS.md) | [HANDS, NOT PERSONAS.](EP06-HANDS-NOT-PERSONAS.md) | 2026-12-02 morning drive | 2026-12-02 9:27 AM PT | v2, 4:32 | v4, 765 words |
 | [EP05](EP05-THE-BIG-JOKE.md) | [THE BIG JOKE.](EP05-THE-BIG-JOKE.md) | 2026-11-25 morning drive | 2026-11-25 10:23 AM PT | v3, 4:30 | v6, 733 words |
 | [EP04](EP04-THE-ROAD-TO-HELL.md) | [THE ROAD TO HELL IS NOW PUBLICLY TRADED.](EP04-THE-ROAD-TO-HELL.md) | 2026-11-19 morning (Anthropic IPO) | 2026-11-19 10:39 AM PT | v1, 5:00 | v2, 738 words |
 | [EP03](EP03-FOLLOW-THE-MONEY.md) | [FOLLOW THE MONEY. POWER ABHORS A VACUUM.](EP03-FOLLOW-THE-MONEY.md) | 2026-11-13 morning drive | 2026-11-13 9:38 AM PST | v1, 5:28 | v3, 801 words |
