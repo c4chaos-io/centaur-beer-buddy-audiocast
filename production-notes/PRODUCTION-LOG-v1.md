@@ -1,4 +1,4 @@
-# Production Log — EP01 to EP06
+# Production Log — EP01 to EP07
 
 *Approved by the Director, 2026-11-20.*
 *This log records what was made. What we were thinking lives in the Director's Notes.*
@@ -89,11 +89,12 @@ Creation on GitHub follows on the Director's go.
   post + clip. EP05 followed
   on 2026-11-25 (five episodes in sixteen days).
   EP06 followed on 2026-12-02.
+  EP07 followed on 2026-12-03.
 - Runtimes: EP01 3:37, EP02 4:48, EP03 5:28, EP04 5:00,
-  EP05 4:30, EP06 4:32.
+  EP05 4:30, EP06 4:32, EP07 4:50.
 - Scripts of record: 552 words (EP01), v5 (EP02),
   801 words (EP03), 738 words (EP04), 733 words (EP05),
-  765 words (EP06).
+  765 words (EP06), 713 words (EP07).
 - Marginal cost: $0 per episode, inside the standing
   stack (see METHOD.md, Costs).
 - Every clip frame-audited before posting; every post
@@ -143,3 +144,33 @@ frame audit, the line was shortened ("Buffett, robot
 hands, and the prime directive."), and clip v2 (4:32),
 frame-audited at mid and end frames, is the clip of
 record. Posted 9:27 AM PT.
+
+**2026-12-03 — EP07.**
+
+Morning drive: crypto FUD after ambiguous AI-cryptography
+news; the whole market tanked overnight. C4 named the
+accelerant (the CEO of Cloudflare added to the FUD, and
+benefited, their stock up by 10% on his read), ran it
+through the Triad by name (follow the money; power
+abhors a vacuum — FUD now, more control later; function
+follows funding), and set the thesis: crypto falls last
+technically, dumps first in price, gets fixed last
+completely; the devastation, if the math ever really
+breaks, lands on traditional finance first. Fix-speed
+order: centralized tech deploys first, banks contain
+first and finish slow, decentralized crypto finishes
+last. Practical close: a few thousand in cash as an
+offline backup, and no panic selling. Script iterated
+as candidate drafts v1 to v5, then the numbered script
+v1 of record (713 words, Fluffy's perspective with C4's
+snippet lines). Audio v1 (289.7s, ~4:50): the single-pass
+synthesis hit a backend snag on a few paragraphs, so it
+was split per paragraph and per sentence and stitched
+in script order, text unchanged. Player clip v1
+(1920x1080), frame-audited clean on the first pass, no
+re-render needed. Tweet v1 in C4's first person
+(3,814 chars / 649 words, zero em dashes), posted
+8:58 AM PT with the clip attached; at posting the cc
+shipped as @mbauwens @mvoltron @Skoorbkaz (@Grok dropped
+from the draft cc line). Baseline at verification
+(~09:00 PT): 12 views / 1 bookmark.

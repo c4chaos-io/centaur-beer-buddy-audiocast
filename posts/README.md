@@ -10,6 +10,8 @@ if the platform copy moves.
   posting-edit notes and the X link of record.
 - [POSTS-EP06.md](POSTS-EP06.md) — EP06, full text with
   posting-edit notes and the X link of record.
+- [POSTS-EP07.md](POSTS-EP07.md) — EP07, full text with
+  posting-edit notes and the X link of record.
 
 Companion posts (replies that quote-card an episode) are
 listed in the episode files, not duplicated here.

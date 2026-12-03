@@ -28,6 +28,14 @@ Buddies.
 
 Newest first (reverse chronological order).
 
+- **EP07 — CRYPTO FALLS LAST, DUMPS FIRST.** — 2026-12-03
+  Crypto FUD, AI cracking cryptography, and who
+  actually falls first when the math breaks.
+  Post: https://x.com/c4chaos/status/2128534231664238609
+  Clip: 4:50, script v1, 713 words. Subtitle:
+  PRICE FIRST, MATH LATER.
+  Index: [EP07](episodes/EP07-CRYPTO-FALLS-LAST-DUMPS-FIRST.md)
+
 - **EP06 — HANDS, NOT PERSONAS.** — 2026-12-02
   A tribute to Buffett, robot hands without a persona,
   and a projection onto a projection.

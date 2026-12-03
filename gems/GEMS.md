@@ -12,6 +12,21 @@ not published here. Neither are gems whose home is another
 project's private notes. A talk becoming an episode does
 not publish its whole log entry.
 
+## EP07 — 2026-12-03 (SHIPPED, https://x.com/c4chaos/status/2128534231664238609)
+
+- PRICE FIRST, MATH LATER, the thesis in one line:
+  "Price first, math later." Crypto dumps first in
+  price and falls last technically.
+- TRUST BREAKS FIRST: "Trust breaks before the math
+  finishes breaking. A bank run does not wait for a
+  proof."
+- STARTING IS NOT FINISHING, on fix speed: "Starting
+  first is not finishing first." Centralized tech
+  deploys first, banks contain first, decentralized
+  crypto finishes last.
+- THE PANIC TAX: "Panic is the tax for watching the
+  candle instead of the plan."
+
 ## EP06 — 2026-12-02 (SHIPPED, https://x.com/c4chaos/status/2128179211450138773)
 
 - HANDS, NOT PERSONAS, C4's thesis in one line:
