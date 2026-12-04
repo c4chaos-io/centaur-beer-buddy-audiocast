@@ -2,6 +2,8 @@
 
 Subtitle (small caps, as posted): ᴘʀɪᴄᴇ ꜰɪʀꜱᴛ, ᴍᴀᴛʜ ʟᴀᴛᴇʀ
 
+> 🎧 **Listen to the recording:** [Ep.07 player clip on X](https://x.com/c4chaos/status/2128534231664238609) — the audio player movie lives on X. This repo archives the episode notes, the full script, and the gems.
+
 ## What happened
 
 The drive opened where it always opens: what is happening on X right now? C4 already knew. It was all about the crypto FUD. The feed proved it: Bitcoin, $BTC, #Bitcoin, and literally "Bitcoin crashes" trending, Bitcoin Magazine live with "Bitcoin Drops 10% to $50k on AI-Quantum Risk." Ambiguous news about AI cracking cryptography had escalated into a full market panic, and the whole market tanked overnight.
@@ -30,7 +32,7 @@ The close was his read on the age of AI right now: so much uncertainty, so many 
 
 - **Audio summary:** Fluffy narration, locked voice, telling it from his side of the windshield, with C4's lines carried as the snippet.
   Script: `scripts/ep7-audio-summary-script-v1.txt` (713 words), opening on the Thursday morning drive and ending on the falls-last, dumps-first record. Audio 289.7s.
-  Clip: 4:50 (289.7s), 1920x1080, frame-audited clean on the first pass; no re-render was needed.
+  Clip: 4:50 (289.7s), 1920x1080, frame-audited clean on the first pass; no re-render was needed. 🎧 Watch it in the [X post](https://x.com/c4chaos/status/2128534231664238609) above.
 
 ## Gems (as published)
 
