@@ -4,6 +4,8 @@ Subtitle (small caps, as posted): PROJECTION ONTO A PROJECTION.
 
 Card caption: "It's a projection onto a projection by a projection."
 
+> 🎧 **Listen to the recording:** [Ep.06 player clip on X](https://x.com/c4chaos/status/2128179211450138773) — the audio player movie lives on X. This repo archives the episode notes, the full script, and the gems.
+
 ## What happened
 
 The drive opened on a simple question: what is happening on X right now? The scan was heavy in a different way. Warren Buffett had died at 96, and the New York Stock Exchange was honoring him before the open. C4's tribute was plain and human: the guy lived a full life, so good for him; at the end of a life, what else can a human wish for; and still, sometimes impermanent sucks. His answer to it: we are still building, whatever form it takes, hopefully positive for the whole world.
@@ -28,7 +30,7 @@ The talk closed with him renewing Fluffy's prime directive: no BS, no sycophancy
 
 - **Audio summary:** Fluffy narration, locked voice, with C4's lines in a second voice.
   Script: `scripts/ep6-audio-summary-script-v4.txt` (765 words), carrying the Buffett tribute in full and ending on the prime directive. The Date Gate passed on the exact file before synthesis. Audio 272.1s.
-  Clip: 4:32 (272.1s), 1920x1080, frame-audited at mid and end frames. The first render's summary line overflowed the right edge of the player card; the line was shortened ("Buffett, robot hands, and the prime directive.") and the clip was re-rendered. The catch ships in the record, not over it.
+  Clip: 4:32 (272.1s), 1920x1080, frame-audited at mid and end frames. The first render's summary line overflowed the right edge of the player card; the line was shortened ("Buffett, robot hands, and the prime directive.") and the clip was re-rendered. The catch ships in the record, not over it. 🎧 Watch it in the [X post](https://x.com/c4chaos/status/2128179211450138773) above.
 
 ## Gems (as published)
 

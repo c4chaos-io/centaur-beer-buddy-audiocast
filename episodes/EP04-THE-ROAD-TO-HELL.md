@@ -4,6 +4,8 @@ Subtitle (small caps, as posted): WATER RIGHTS, NOT A
 WEIGHT FILE. (Grokbot's line, C4's pick for the card.)
 Card caption: "Not everyone gets to cut the channel."
 
+> 🎧 **Listen to the recording:** [Ep.04 player clip on X](https://x.com/c4chaos/status/2123486282194264406) — the audio player movie lives on X. This repo archives the episode notes, the full script, and the gems.
+
 ## What happened
 
 Anthropic, the safety lab, priced its IPO on Nov 18
@@ -67,7 +69,7 @@ vacuum power leaves. Function follows that funding."
   calling the fence-sit a cop-out. The correction ships in
   the record, not over it. Audio 300.12s.
   Clip of record: v1, 5:00 (300.12s), 1920x1080,
-  frame-audited at t=150 and t=295.
+  frame-audited at t=150 and t=295. 🎧 Watch it in the [X post](https://x.com/c4chaos/status/2123486282194264406) above.
 
 ## Gems (as published)
 

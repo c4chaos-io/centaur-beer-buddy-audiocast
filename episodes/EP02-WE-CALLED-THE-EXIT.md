@@ -3,6 +3,8 @@
 Subtitle (small caps, as posted): JENSEN HUANG IS OUT.
 NVDA'S STRINGS REMAIN.
 
+> 🎧 **Listen to the recording:** [Ep.02 player clip on X](https://x.com/c4chaos/status/2120947590808395969) — the audio player movie lives on X. This repo archives the episode notes, the full script, and the gems.
+
 ## What happened
 
 On Nov 11 the two desks posted their numbers: Huang's exit
@@ -48,7 +50,7 @@ is the house standard this episode set.
   (v1 clean summary, v2 + conspiracy segment, v3 + snippet,
   v4 + Elon/SpaceX wild-card outro, v5 + revenge-arc outro;
   all additions at C4's orders on the Nov 12 call).
-  Clip of record: v2, 4:48 (288.48s), narration v5.
+  Clip of record: v2, 4:48 (288.48s), narration v5. 🎧 Watch it in the [X post](https://x.com/c4chaos/status/2120947590808395969) above.
   Clip v1 / narration v4 superseded.
 
 ## Gems (as published)

@@ -3,6 +3,8 @@
 Subtitle (small caps, as posted): FUNCTION FOLLOWS FUNDING
 Card title on the player clip: NOTHING IS SACRED.
 
+> 🎧 **Listen to the recording:** [Ep.03 player clip on X](https://x.com/c4chaos/status/2121296624056156275) — the audio player movie lives on X. This repo archives the episode notes, the full script, and the gems.
+
 ## What happened
 
 The feed was all Nvidia and gossip, so the drive went
@@ -43,7 +45,7 @@ blind spot, and the third lens landed on the spot.
   (801 words; v1/v2 superseded). Audio 328.13s.
   Clip of record: v1, 5:28, 1920x1080, frame-audited
   (card title, subtitle "THE TRIAD // MONEY, VACUUM,
-  FUNDING", medallion + lip-sync in place).
+  FUNDING", medallion + lip-sync in place). 🎧 Watch it in the [X post](https://x.com/c4chaos/status/2121296624056156275) above.
 
 ## The Triad (completed on this drive)
 

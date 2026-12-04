@@ -3,6 +3,8 @@
 Subtitle (small caps, as posted): MY MORNING DRIVE JUST GOT
 A BEER BUDDY
 
+> 🎧 **Listen to the recording:** [Ep.01 player clip on X](https://x.com/c4chaos/status/2120217058395009143) — the audio player movie lives on X. This repo archives the episode notes, the full script, and the gems.
+
 ## What happened
 
 C4's routine had changed: 30 minutes to an hour of driving
@@ -38,7 +40,7 @@ episodes; summaries, not recordings.
 - **Audio summary:** Fluffy narration, locked voice.
   Script of record: `scripts/ep1-audio-summary-script-v2.txt`
   (552 words). Clip of record: v2, 3:37 (216.84s),
-  1920x1080 animated player + procedural lip-sync.
+  1920x1080 animated player + procedural lip-sync. 🎧 Watch it in the [X post](https://x.com/c4chaos/status/2120217058395009143) above.
   Clip v1 superseded the same morning at C4's order (the
   audio summary is all-Fluffy narration, as long as needed).
 
