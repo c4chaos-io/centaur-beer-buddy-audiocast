@@ -4,9 +4,12 @@ Filed 2026-12-05. The announcement that the CBB Audiocast
 is now on YouTube, all seven episodes in one playlist.
 C4 uploaded the episodes and built the playlist; Fluffy
 filed this post and wired the links through the repo.
-The text below is the announcement as filed in this repo,
-ready to post on X as is (971 chars / 160 words, zero em dashes,
-spice one pepper).
+The text below is the announcement as filed in this repo
+(971 chars / 160 words, zero em dashes, spice one pepper).
+
+Posted on X: https://x.com/c4chaos/status/2129215177518457303
+Sat 2026-12-05, 6:03 AM PT, shipped verbatim as drafted.
+Baseline at verification (~6:04 AM PT): 9 views.
 
 Playlist: https://youtube.com/playlist?list=PLRv_U07o9hOQ
 

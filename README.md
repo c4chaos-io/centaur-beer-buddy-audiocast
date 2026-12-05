@@ -86,6 +86,31 @@ Newest first (reverse chronological order).
 
 Full index: [episodes/README.md](episodes/README.md)
 
+## Posts
+
+The written summaries as posted on X, plus announcements.
+Newest first.
+
+- **[THE BOOTH IS NOW ON YOUTUBE.](posts/POSTS-YOUTUBE-PLAYLIST.md)** — 2026-12-05
+  The YouTube playlist announcement: all seven episodes,
+  one playlist.
+  Post: https://x.com/c4chaos/status/2129215177518457303
+  Playlist: https://youtube.com/playlist?list=PLRv_U07o9hOQ
+
+- **[EP07 — CRYPTO FALLS LAST, DUMPS FIRST.](posts/POSTS-EP07.md)** — 2026-12-03
+  Post: https://x.com/c4chaos/status/2128534231664238609
+
+- **[EP06 — HANDS, NOT PERSONAS.](posts/POSTS-EP06.md)** — 2026-12-02
+  Post: https://x.com/c4chaos/status/2128179211450138773
+
+- **[EP05 — THE BIG JOKE.](posts/POSTS-EP05.md)** — 2026-11-25
+  Post: https://x.com/c4chaos/status/2125656519488487589
+
+- **[EP01 to EP04.](posts/POSTS-EP01-EP04.md)** — 2026-11-10 to 2026-11-19
+  The first four episode posts, full texts in one file.
+
+Full index: [posts/README.md](posts/README.md)
+
 ## How an episode is made
 
 1. A voice talk happens in the car (or on a walk, at the gym,
