@@ -10,6 +10,10 @@ The text below is the announcement as filed in this repo
 Posted on X: https://x.com/c4chaos/status/2129215177518457303
 Sat 2026-12-05, 6:03 AM PT, shipped verbatim as drafted.
 Baseline at verification (~6:04 AM PT): 9 views.
+Follow-up reply: https://x.com/c4chaos/status/2129216009584394556
+Sat 2026-12-05, 6:07 AM PT, under the announcement post,
+pointing at the posts index (posts/README.md):
+"The paper trail lives in the repo."
 
 Playlist: https://youtube.com/playlist?list=PLRv_U07o9hOQ
 
