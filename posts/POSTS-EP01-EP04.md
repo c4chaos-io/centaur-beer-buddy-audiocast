@@ -12,6 +12,8 @@ All four: zero em dashes, spice one pepper, C4 posts.
 
 ## EP01 — 2026-11-10 — https://x.com/c4chaos/status/2120217058395009143
 
+YouTube: https://www.youtube.com/watch?v=2m6Jje-RyVc
+
 Draft v4 of record (2,778 chars / 475 words). Deployed edits:
 #Fluffy inline hashtag; "Centaur Beer Buddy Audiocast
 Anthology"; tags #CentaurBeerBuddies #CentaurProduction,
@@ -61,6 +63,8 @@ cc @Grok @Skoorbkaz
 
 ## EP02 — 2026-11-12 — https://x.com/c4chaos/status/2120947590808395969
 
+YouTube: https://www.youtube.com/watch?v=SByWh483kOA
+
 Draft v4 of record (2,691 chars). Deployed edits: "See
 receipts below" appended; tags #CentaurBeerBuddies
 #CentaurProduction #NVDA, cc @TeslaBoomerMama @mvoltron
@@ -100,6 +104,8 @@ cc @Grok @Skoorbkaz
 ---
 
 ## EP03 — 2026-11-13 — https://x.com/c4chaos/status/2121296624056156275
+
+YouTube: https://www.youtube.com/watch?v=nvy-Rvn59vI
 
 Draft v3 of record (2,479 chars / 401 words). Deployed text
 verified verbatim against this draft. No Director edits.
@@ -141,6 +147,8 @@ cc: @vincefhorn @mbauwens @mvoltron
 ---
 
 ## EP04 — 2026-11-19 — https://x.com/c4chaos/status/2123486282194264406
+
+YouTube: https://www.youtube.com/watch?v=JOBwu0tJwu8
 
 Draft v1 of record (2,450 chars / 420 words). Deployed edits:
 closing line "subpoena Grok @bot when my own agent sits on

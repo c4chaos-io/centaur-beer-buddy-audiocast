@@ -8,6 +8,8 @@ Zero em dashes, spice one pepper, C4 posts.
 
 ## EP07 — 2026-12-03 — https://x.com/c4chaos/status/2128534231664238609
 
+YouTube: https://www.youtube.com/watch?v=aYeiZUmP_Pk
+
 Draft v1 of record (3,814 chars / 649 words). Deployed edit, per the anchors-only verification read of the shipped post (~09:00 PT, 12 views / 1 bookmark): cc shipped as @mbauwens @mvoltron @Skoorbkaz; the draft cc below was @Grok @mbauwens @mvoltron @Skoorbkaz. Player clip v1 (4:50) attached. Hashtags shipped as drafted below.
 
 ```

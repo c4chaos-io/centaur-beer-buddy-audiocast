@@ -174,3 +174,18 @@ re-render needed. Tweet v1 in C4's first person
 shipped as @mbauwens @mvoltron @Skoorbkaz (@Grok dropped
 from the draft cc line). Baseline at verification
 (~09:00 PT): 12 views / 1 bookmark.
+
+**2026-12-05 — the booth lands on YouTube.**
+
+C4 uploaded all seven episodes to YouTube and filed them
+as one playlist, "Centaur Beer Buddy Audiocast":
+https://youtube.com/playlist?list=PLRv_U07o9hOQ
+Repo updated the same day: the announcement post is filed
+at posts/POSTS-YOUTUBE-PLAYLIST.md, every episode file and
+every post file now carries its episode's YouTube link,
+and the README and indexes carry the playlist. X remains
+the post of record; YouTube is the second listening home.
+Per-episode YouTube links: EP01 https://www.youtube.com/watch?v=2m6Jje-RyVc,
+EP02 https://www.youtube.com/watch?v=SByWh483kOA, EP03 https://www.youtube.com/watch?v=nvy-Rvn59vI,
+EP04 https://www.youtube.com/watch?v=JOBwu0tJwu8, EP05 https://www.youtube.com/watch?v=RR7hfIGk1wY,
+EP06 https://www.youtube.com/watch?v=cJUFfgHnPQ8, EP07 https://www.youtube.com/watch?v=aYeiZUmP_Pk.

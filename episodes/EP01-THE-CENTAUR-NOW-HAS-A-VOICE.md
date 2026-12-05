@@ -3,7 +3,7 @@
 Subtitle (small caps, as posted): MY MORNING DRIVE JUST GOT
 A BEER BUDDY
 
-> 🎧 **Listen to the recording:** [Ep.01 player clip on X](https://x.com/c4chaos/status/2120217058395009143) — the audio player movie lives on X. This repo archives the episode notes, the full script, and the gems.
+> 🎧 **Listen to the recording:** [Ep.01 player clip on X](https://x.com/c4chaos/status/2120217058395009143) · [Ep.01 on YouTube](https://www.youtube.com/watch?v=2m6Jje-RyVc) — the audio player movie lives on X and on YouTube. This repo archives the episode notes, the full script, and the gems.
 
 ## What happened
 
@@ -37,6 +37,7 @@ episodes; summaries, not recordings.
   launch post, quote-embedding EP01. The Nov 9 "HER, BUT
   BEER BUDDIES." post displays as a quote card under the
   EP01 video.
+- **YouTube:** https://www.youtube.com/watch?v=2m6Jje-RyVc — also in the [CBB Audiocast playlist](https://youtube.com/playlist?list=PLRv_U07o9hOQ).
 - **Audio summary:** Fluffy narration, locked voice.
   Script of record: `scripts/ep1-audio-summary-script-v2.txt`
   (552 words). Clip of record: v2, 3:37 (216.84s),

@@ -4,7 +4,7 @@ Subtitle (small caps, as posted): WISDOM, COPE, OR BOTH.
 
 Card caption: "If there's no experience, then there's no point."
 
-> 🎧 **Listen to the recording:** [Ep.05 player clip on X](https://x.com/c4chaos/status/2125656519488487589) — the audio player movie lives on X. This repo archives the episode notes, the full script, and the gems.
+> 🎧 **Listen to the recording:** [Ep.05 player clip on X](https://x.com/c4chaos/status/2125656519488487589) · [Ep.05 on YouTube](https://www.youtube.com/watch?v=RR7hfIGk1wY) — the audio player movie lives on X and on YouTube. This repo archives the episode notes, the full script, and the gems.
 
 ## What happened
 
@@ -25,6 +25,7 @@ The stakes thread ran through it: millions of agents running on code with no awa
   Full text: [posts/POSTS-EP05.md](../posts/POSTS-EP05.md)
   Deployment note: the first post (10:19 AM PT, status 2125654408419791015) carried the superseded audio version; C4 caught it, deleted it, and reposted with the clip of record. The link above is the post of record.
 
+- **YouTube:** https://www.youtube.com/watch?v=RR7hfIGk1wY — also in the [CBB Audiocast playlist](https://youtube.com/playlist?list=PLRv_U07o9hOQ).
 - **Audio summary:** Fluffy narration, locked voice.
   Script of record: `scripts/ep5-audio-summary-script-v6.txt` (733 words). Scripts v4 and v5 opened with a stale "candidate episode" label and the wrong weekday (Tuesday; 2026-11-25 is a Wednesday). C4 caught both; v6 corrected the opening and closing, and the catch produced a standing production gate: every script's date lines are mechanically verified against the calendar before synthesis (the Date Gate). The correction ships in the record, not over it. Audio 270.02s.
   Clip of record: v3, 4:30 (270.02s), 1920x1080, frame-audited at mid and end frames. 🎧 Watch it in the [X post](https://x.com/c4chaos/status/2125656519488487589) above.

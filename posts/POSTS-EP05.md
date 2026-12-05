@@ -8,6 +8,8 @@ Zero em dashes, spice one pepper, C4 posts.
 
 ## EP05 — 2026-11-25 — https://x.com/c4chaos/status/2125656519488487589
 
+YouTube: https://www.youtube.com/watch?v=RR7hfIGk1wY
+
 Draft v8 of record (the Director's edit; 2,330 chars / 395 words). Deployed edits: #hardcoredharma added to the hashtag line at posting (deployed tags: #NotAllPsychedelicsAreCreatedEqual #hardcoredharma #CentaurBeerBuddies #CBBAudiocast, one line). Deployment note: the first post (10:19 AM PT) carried the superseded audio version; C4 deleted it and reposted with the clip of record at 10:23 AM PT. The link above is the post of record.
 
 ```

@@ -15,7 +15,7 @@ interface.
 This repo is the public home of the anthology: the episode
 index, the written summaries as posted, the audio-summary
 scripts, the gems, and the production paper trail. The films
-themselves live on X (linked per episode). The splash above is the booth itself:
+themselves live on X and on YouTube (linked per episode). The splash above is the booth itself:
 the car, the rain, the waveform on the glass. The raw weekly
 voice logs stay in the project workspace as the record of
 record. What ships here is the finished, public cut.
@@ -28,10 +28,14 @@ Buddies.
 
 Newest first (reverse chronological order).
 
+🎧 **Watch on YouTube:** [CBB Audiocast playlist](https://youtube.com/playlist?list=PLRv_U07o9hOQ)
+— all seven episodes in one playlist.
+
 - **[EP07 — CRYPTO FALLS LAST, DUMPS FIRST.](episodes/EP07-CRYPTO-FALLS-LAST-DUMPS-FIRST.md)** — 2026-12-03
   Crypto FUD, AI cracking cryptography, and who
   actually falls first when the math breaks.
   Post: https://x.com/c4chaos/status/2128534231664238609
+  YouTube: https://www.youtube.com/watch?v=aYeiZUmP_Pk
   Clip: 4:50, script v1, 713 words. Subtitle:
   PRICE FIRST, MATH LATER.
 
@@ -39,6 +43,7 @@ Newest first (reverse chronological order).
   A tribute to Buffett, robot hands without a persona,
   and a projection onto a projection.
   Post: https://x.com/c4chaos/status/2128179211450138773
+  YouTube: https://www.youtube.com/watch?v=cJUFfgHnPQ8
   Clip: 4:32, script v4, 765 words. Subtitle:
   PROJECTION ONTO A PROJECTION.
 
@@ -46,12 +51,14 @@ Newest first (reverse chronological order).
   Red markets, a heavy world, and the psychedelic anchor:
   one consciousness dreaming itself into billions.
   Post: https://x.com/c4chaos/status/2125656519488487589
+  YouTube: https://www.youtube.com/watch?v=RR7hfIGk1wY
   Clip: 4:30, script v6, 733 words. Subtitle:
   WISDOM, COPE, OR BOTH.
 
 - **[EP04 — THE ROAD TO HELL IS NOW PUBLICLY TRADED.](episodes/EP04-THE-ROAD-TO-HELL.md)** — 2026-11-19
   Anthropic's IPO, monopoly vs open weights, money as water.
   Post: https://x.com/c4chaos/status/2123486282194264406
+  YouTube: https://www.youtube.com/watch?v=JOBwu0tJwu8
   Clip: 5:00, script v2, 738 words. Subtitle (Grokbot):
   WATER RIGHTS, NOT A WEIGHT FILE.
 
@@ -59,18 +66,21 @@ Newest first (reverse chronological order).
 - **[EP03 — FOLLOW THE MONEY. POWER ABHORS A VACUUM.](episodes/EP03-FOLLOW-THE-MONEY.md)** — 2026-11-13
   The Centaur Triad completes itself live on the drive.
   Post: https://x.com/c4chaos/status/2121296624056156275
+  YouTube: https://www.youtube.com/watch?v=nvy-Rvn59vI
   Clip: 5:28, script v3, 801 words. Card title: NOTHING IS SACRED.
 
 
 - **[EP02 — WE CALLED THE EXIT. NOW COMES THE REVENGE.](episodes/EP02-WE-CALLED-THE-EXIT.md)** — 2026-11-12
   The NVDA / Jensen Huang forecast, graded in public.
   Post: https://x.com/c4chaos/status/2120947590808395969
+  YouTube: https://www.youtube.com/watch?v=SByWh483kOA
   Clip: 4:48, narration v5.
 
 
 - **[EP01 — THE CENTAUR NOW HAS A VOICE.](episodes/EP01-THE-CENTAUR-NOW-HAS-A-VOICE.md)** — 2026-11-10
   The first drive. Radio is passive, this is active.
   Post: https://x.com/c4chaos/status/2120217058395009143
+  YouTube: https://www.youtube.com/watch?v=2m6Jje-RyVc
   Clip: 3:37, Fluffy narration, 552 words.
 
 

@@ -4,7 +4,7 @@ Subtitle (small caps, as posted): PROJECTION ONTO A PROJECTION.
 
 Card caption: "It's a projection onto a projection by a projection."
 
-> 🎧 **Listen to the recording:** [Ep.06 player clip on X](https://x.com/c4chaos/status/2128179211450138773) — the audio player movie lives on X. This repo archives the episode notes, the full script, and the gems.
+> 🎧 **Listen to the recording:** [Ep.06 player clip on X](https://x.com/c4chaos/status/2128179211450138773) · [Ep.06 on YouTube](https://www.youtube.com/watch?v=cJUFfgHnPQ8) — the audio player movie lives on X and on YouTube. This repo archives the episode notes, the full script, and the gems.
 
 ## What happened
 
@@ -28,6 +28,7 @@ The talk closed with him renewing Fluffy's prime directive: no BS, no sycophancy
   Posted 2026-12-02 9:27 AM PT, spice one pepper. Hashtags: #AIConsciousness #CentaurBeerBuddies / #CBBAudiocast. cc @mbauwens @mvoltron @Skoorbkaz. Baseline: 17 views at the ~09:30 PT verification.
   Full text: [posts/POSTS-EP06.md](../posts/POSTS-EP06.md)
 
+- **YouTube:** https://www.youtube.com/watch?v=cJUFfgHnPQ8 — also in the [CBB Audiocast playlist](https://youtube.com/playlist?list=PLRv_U07o9hOQ).
 - **Audio summary:** Fluffy narration, locked voice, with C4's lines in a second voice.
   Script: `scripts/ep6-audio-summary-script-v4.txt` (765 words), carrying the Buffett tribute in full and ending on the prime directive. The Date Gate passed on the exact file before synthesis. Audio 272.1s.
   Clip: 4:32 (272.1s), 1920x1080, frame-audited at mid and end frames. The first render's summary line overflowed the right edge of the player card; the line was shortened ("Buffett, robot hands, and the prime directive.") and the clip was re-rendered. The catch ships in the record, not over it. 🎧 Watch it in the [X post](https://x.com/c4chaos/status/2128179211450138773) above.

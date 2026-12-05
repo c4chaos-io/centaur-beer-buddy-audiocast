@@ -3,7 +3,7 @@
 Subtitle (small caps, as posted): JENSEN HUANG IS OUT.
 NVDA'S STRINGS REMAIN.
 
-> 🎧 **Listen to the recording:** [Ep.02 player clip on X](https://x.com/c4chaos/status/2120947590808395969) — the audio player movie lives on X. This repo archives the episode notes, the full script, and the gems.
+> 🎧 **Listen to the recording:** [Ep.02 player clip on X](https://x.com/c4chaos/status/2120947590808395969) · [Ep.02 on YouTube](https://www.youtube.com/watch?v=SByWh483kOA) — the audio player movie lives on X and on YouTube. This repo archives the episode notes, the full script, and the gems.
 
 ## What happened
 
@@ -45,6 +45,7 @@ is the house standard this episode set.
 - **Companion:** https://x.com/c4chaos/status/2120961883457175776
   (2026-11-12 11:28 AM PT) — reply under Sawyer Merritt's
   Jensen/Elon post, quote-embedding EP02.
+- **YouTube:** https://www.youtube.com/watch?v=SByWh483kOA — also in the [CBB Audiocast playlist](https://youtube.com/playlist?list=PLRv_U07o9hOQ).
 - **Audio summary:** Fluffy narration, locked voice.
   Script of record: `scripts/ep2-audio-summary-script-v5.txt`
   (v1 clean summary, v2 + conspiracy segment, v3 + snippet,

@@ -8,6 +8,8 @@ Zero em dashes, spice one pepper, C4 posts.
 
 ## EP06 — 2026-12-02 — https://x.com/c4chaos/status/2128179211450138773
 
+YouTube: https://www.youtube.com/watch?v=cJUFfgHnPQ8
+
 Draft v4 of record (3,214 chars / 562 words). Deployed edits, per the anchors-only verification read of the shipped post (~09:30 PT, 17 views): cc shipped as @mbauwens @mvoltron @Skoorbkaz; the draft cc below was @Grok @mbauwens @vincefhorn @mvoltron. The shipped hashtag read shows #AIConsciousness #CentaurBeerBuddies / #CBBAudiocast; the draft hashtag line below also carries #AI #Robotics, which the single verification read did not confirm.
 
 ```

@@ -3,7 +3,7 @@
 Subtitle (small caps, as posted): FUNCTION FOLLOWS FUNDING
 Card title on the player clip: NOTHING IS SACRED.
 
-> 🎧 **Listen to the recording:** [Ep.03 player clip on X](https://x.com/c4chaos/status/2121296624056156275) — the audio player movie lives on X. This repo archives the episode notes, the full script, and the gems.
+> 🎧 **Listen to the recording:** [Ep.03 player clip on X](https://x.com/c4chaos/status/2121296624056156275) · [Ep.03 on YouTube](https://www.youtube.com/watch?v=nvy-Rvn59vI) — the audio player movie lives on X and on YouTube. This repo archives the episode notes, the full script, and the gems.
 
 ## What happened
 
@@ -40,6 +40,7 @@ blind spot, and the third lens landed on the spot.
   #CentaurBeerBuddies #CentaurProduction #Psychedelics
   #NotAllPsychedelicsAreCreatedEqual.
   Full text: [posts/POSTS-EP01-EP04.md](../posts/POSTS-EP01-EP04.md)
+- **YouTube:** https://www.youtube.com/watch?v=nvy-Rvn59vI — also in the [CBB Audiocast playlist](https://youtube.com/playlist?list=PLRv_U07o9hOQ).
 - **Audio summary:** Fluffy narration, locked voice.
   Script of record: `scripts/ep3-audio-summary-script-v3.txt`
   (801 words; v1/v2 superseded). Audio 328.13s.

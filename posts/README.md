@@ -13,6 +13,10 @@ if the platform copy moves.
 - [POSTS-EP07.md](POSTS-EP07.md) — EP07, full text with
   posting-edit notes and the X link of record.
 
+- [POSTS-YOUTUBE-PLAYLIST.md](POSTS-YOUTUBE-PLAYLIST.md) —
+  2026-12-05, the YouTube playlist announcement, with the
+  playlist link and every episode's YouTube link.
+
 Companion posts (replies that quote-card an episode) are
 listed in the episode files, not duplicated here.
 

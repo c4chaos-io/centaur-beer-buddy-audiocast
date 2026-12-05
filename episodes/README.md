@@ -8,6 +8,9 @@ in `scripts/`. This index is the map.
 
 Episodes are listed newest first (reverse chronological order).
 
+🎧 Watch the whole run on YouTube: [CBB Audiocast playlist](https://youtube.com/playlist?list=PLRv_U07o9hOQ)
+— each episode file also carries its own YouTube link.
+
 | Ep | Title (as posted) | Talk | Posted | Clip | Script of record |
 |---|---|---|---|---|---|
 | [EP07](EP07-CRYPTO-FALLS-LAST-DUMPS-FIRST.md) | [CRYPTO FALLS LAST, DUMPS FIRST.](EP07-CRYPTO-FALLS-LAST-DUMPS-FIRST.md) | 2026-12-03 morning drive | 2026-12-03 8:58 AM PT | v1, 4:50 | v1, 713 words |

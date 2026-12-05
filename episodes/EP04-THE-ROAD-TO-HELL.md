@@ -4,7 +4,7 @@ Subtitle (small caps, as posted): WATER RIGHTS, NOT A
 WEIGHT FILE. (Grokbot's line, C4's pick for the card.)
 Card caption: "Not everyone gets to cut the channel."
 
-> 🎧 **Listen to the recording:** [Ep.04 player clip on X](https://x.com/c4chaos/status/2123486282194264406) — the audio player movie lives on X. This repo archives the episode notes, the full script, and the gems.
+> 🎧 **Listen to the recording:** [Ep.04 player clip on X](https://x.com/c4chaos/status/2123486282194264406) · [Ep.04 on YouTube](https://www.youtube.com/watch?v=JOBwu0tJwu8) — the audio player movie lives on X and on YouTube. This repo archives the episode notes, the full script, and the gems.
 
 ## What happened
 
@@ -61,6 +61,7 @@ vacuum power leaves. Function follows that funding."
   #CentaurBeerBuddies #CentaurProduction #CBBAudiocast
   #PWhichDoom.
   Full text: [posts/POSTS-EP01-EP04.md](../posts/POSTS-EP01-EP04.md)
+- **YouTube:** https://www.youtube.com/watch?v=JOBwu0tJwu8 — also in the [CBB Audiocast playlist](https://youtube.com/playlist?list=PLRv_U07o9hOQ).
 - **Audio summary:** Fluffy narration, locked voice.
   Script of record: `scripts/ep4-audio-summary-script-v2.txt`
   (738 words). Script v1 (722 words) corrected to v2 after

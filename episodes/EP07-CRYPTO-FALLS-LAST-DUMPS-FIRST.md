@@ -2,7 +2,7 @@
 
 Subtitle (small caps, as posted): ᴘʀɪᴄᴇ ꜰɪʀꜱᴛ, ᴍᴀᴛʜ ʟᴀᴛᴇʀ
 
-> 🎧 **Listen to the recording:** [Ep.07 player clip on X](https://x.com/c4chaos/status/2128534231664238609) — the audio player movie lives on X. This repo archives the episode notes, the full script, and the gems.
+> 🎧 **Listen to the recording:** [Ep.07 player clip on X](https://x.com/c4chaos/status/2128534231664238609) · [Ep.07 on YouTube](https://www.youtube.com/watch?v=aYeiZUmP_Pk) — the audio player movie lives on X and on YouTube. This repo archives the episode notes, the full script, and the gems.
 
 ## What happened
 
@@ -30,6 +30,7 @@ The close was his read on the age of AI right now: so much uncertainty, so many 
   Posted 2026-12-03 8:58 AM PT, spice one pepper. Hashtags: #AI #Crypto #Bitcoin #Cryptography #CentaurBeerBuddies / #CBBAudiocast. cc as shipped @mbauwens @mvoltron @Skoorbkaz; the draft cc carried @Grok as well, dropped at posting. Baseline: 12 views / 1 bookmark at the ~09:00 PT verification.
   Full text: [posts/POSTS-EP07.md](../posts/POSTS-EP07.md)
 
+- **YouTube:** https://www.youtube.com/watch?v=aYeiZUmP_Pk — also in the [CBB Audiocast playlist](https://youtube.com/playlist?list=PLRv_U07o9hOQ).
 - **Audio summary:** Fluffy narration, locked voice, telling it from his side of the windshield, with C4's lines carried as the snippet.
   Script: `scripts/ep7-audio-summary-script-v1.txt` (713 words), opening on the Thursday morning drive and ending on the falls-last, dumps-first record. Audio 289.7s.
   Clip: 4:50 (289.7s), 1920x1080, frame-audited clean on the first pass; no re-render was needed. 🎧 Watch it in the [X post](https://x.com/c4chaos/status/2128534231664238609) above.
