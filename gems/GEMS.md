@@ -12,6 +12,17 @@ not published here. Neither are gems whose home is another
 project's private notes. A talk becoming an episode does
 not publish its whole log entry.
 
+## EP08 — 2026-12-08 (SHIPPED, https://x.com/c4chaos/status/2130383851512119742)
+
+- RATTLING THE CAGE, C4's slogan for the personhood
+  post: "Rattling the cage with clarity."
+- THE CENTAUR WAY, C4 on the morning drive method:
+  "That is how we roll. That is the Centaur Way."
+- CORRECTIONS MOVE PINS, the map's standing invite:
+  "Corrections move pins. That is the map working."
+- THE RIGHTS MONSTER: "The monster is not the AI.
+  The monster is the premature grant."
+
 ## EP07 — 2026-12-03 (SHIPPED, https://x.com/c4chaos/status/2128534231664238609)
 
 - PRICE FIRST, MATH LATER, the thesis in one line:

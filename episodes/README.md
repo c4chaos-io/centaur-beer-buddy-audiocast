@@ -13,6 +13,7 @@ Episodes are listed newest first (reverse chronological order).
 
 | Ep | Title (as posted) | Talk | Posted | Clip | Script of record |
 |---|---|---|---|---|---|
+| [EP08](EP08-NO-STAKES-NO-PERSONHOOD.md) | [NO STAKES, NO PERSONHOOD.](EP08-NO-STAKES-NO-PERSONHOOD.md) | 2026-12-08 morning drive | 2026-12-08 11:29 AM PT | v1, 4:37 | v1, 712 words |
 | [EP07](EP07-CRYPTO-FALLS-LAST-DUMPS-FIRST.md) | [CRYPTO FALLS LAST, DUMPS FIRST.](EP07-CRYPTO-FALLS-LAST-DUMPS-FIRST.md) | 2026-12-03 morning drive | 2026-12-03 8:58 AM PT | v1, 4:50 | v1, 713 words |
 | [EP06](EP06-HANDS-NOT-PERSONAS.md) | [HANDS, NOT PERSONAS.](EP06-HANDS-NOT-PERSONAS.md) | 2026-12-02 morning drive | 2026-12-02 9:27 AM PT | v2, 4:32 | v4, 765 words |
 | [EP05](EP05-THE-BIG-JOKE.md) | [THE BIG JOKE.](EP05-THE-BIG-JOKE.md) | 2026-11-25 morning drive | 2026-11-25 10:23 AM PT | v3, 4:30 | v6, 733 words |

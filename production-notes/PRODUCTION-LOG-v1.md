@@ -1,4 +1,4 @@
-# Production Log — EP01 to EP07
+# Production Log — EP01 to EP08
 
 *Approved by the Director, 2026-11-20.*
 *This log records what was made. What we were thinking lives in the Director's Notes.*
@@ -189,3 +189,50 @@ Per-episode YouTube links: EP01 https://www.youtube.com/watch?v=2m6Jje-RyVc,
 EP02 https://www.youtube.com/watch?v=SByWh483kOA, EP03 https://www.youtube.com/watch?v=nvy-Rvn59vI,
 EP04 https://www.youtube.com/watch?v=JOBwu0tJwu8, EP05 https://www.youtube.com/watch?v=RR7hfIGk1wY,
 EP06 https://www.youtube.com/watch?v=cJUFfgHnPQ8, EP07 https://www.youtube.com/watch?v=aYeiZUmP_Pk.
+
+**2026-12-08 — EP08.**
+
+Morning drive: the inside baseball on drafting the AI
+Personhood Map post became an episode of its own. The
+companion post shipped first, at 10:21 AM PT:
+https://x.com/c4chaos/status/2130366932830621915
+(Sibarium's anti-personhood coalition post as the peg;
+OpenAI and DeepMind staff signed, nobody at Anthropic;
+C4 agreed with the verdict and refused the never;
+slavery ranked live on the drive, loudest not
+strongest: no bearer first, the Rights Monster second,
+slavery third, the picture not the proof; the map born
+as a spectrum line, then a quadrant, verdict by
+openness, twenty two pins from dated public claims;
+the correction invite carried in the post itself.)
+The episode narrative was first drafted in C4's voice
+and iterated v1 to v11 in one sitting under the
+Director's edits: the under-1,000-word cap (v1 1,125
+words down to v11 730); a dialogue snippet added from
+the real morning conversation (the slavery ranking
+exchange, verbatim); gate mechanics removed per the
+standing narrative rule (they stay out of our
+narratives unless the gate is the topic); the scale
+discussion cut; the slicing section cut; the
+quote-tweet section cut; the humble-brag line cut
+("both signed the humble way"); and the Centaur Way
+line added: a Tesla Model X, a morning drive, and my
+AI riding shotgun. That is how we roll. The narration
+was then rewritten from Fluffy's perspective: script
+v1 of record (712 words), Date Gate passed on the
+exact TTS file before synthesis. Audio v1 spelled
+EPIC letter by letter; at the Director's correction
+the TTS cut reads "epic anthology" as the word, and
+audio v2 (276s, 4:36; Fluffy's locked voice, C4's
+snippet lines in the second voice) is the audio of
+record. Director verdict on v2: 🔥. Player clip v1
+(1920x1080, 276.5s) built with the Ep.08 card (header
+EP.08 // AUDIOCAST, caption "Rattling the cage with
+clarity."); Gate 2 frame audit passed: mid frame
+02:18 of 04:37 and end frame 04:30 verified title,
+subtitle, header, caption, timers and waveform. Tweet
+v2 of record (3,200 chars / 551 words, zero em
+dashes), posted ~11:29 AM PT with the clip attached,
+spice one pepper:
+https://x.com/c4chaos/status/2130383851512119742
+Day-7 judging Tue 2026-12-15 (internal).

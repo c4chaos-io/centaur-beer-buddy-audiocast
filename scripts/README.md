@@ -15,6 +15,7 @@ listed here so the lineage is checkable.
 | EP05 | [ep5-audio-summary-script-v6.txt](ep5-audio-summary-script-v6.txt) | 733 | v1 to v5 (v4/v5 carried a stale "candidate episode" label and the wrong weekday; corrected in v6, which also produced the standing Date Gate) |
 | EP06 | [ep6-audio-summary-script-v4.txt](ep6-audio-summary-script-v4.txt) | 765 | v1 to v3 (candidate drafts, 808 / 760 / 685 words; v4 is the first numbered Episode Six script, Buffett tribute in full, Date Gate passed before synthesis) |
 | EP07 | [ep7-audio-summary-script-v1.txt](ep7-audio-summary-script-v1.txt) | 713 | candidate drafts v1 to v5 (694 / 819 / 1,106 / 599 / 715 words; v1 is the first numbered Episode Seven script, Fluffy's perspective with C4's snippet lines) |
+| EP08 | [ep8-audio-summary-script-v1.txt](ep8-audio-summary-script-v1.txt) | 712 | narrative drafts in C4's voice v1 to v11 in the workspace (1,125 down to 730 words under the Director's cuts); v1 is the first numbered Episode Eight script, rewritten in Fluffy's perspective with C4's snippet lines, Date Gate passed on the exact TTS file before synthesis |
 
 Rules that govern these files:
 

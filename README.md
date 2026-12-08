@@ -31,6 +31,14 @@ Newest first (reverse chronological order).
 🎧 **Watch on YouTube:** [CBB Audiocast playlist](https://youtube.com/playlist?list=PLRv_U07o9hOQ)
 — all seven episodes in one playlist.
 
+- **[EP08 — NO STAKES, NO PERSONHOOD.](episodes/EP08-NO-STAKES-NO-PERSONHOOD.md)** — 2026-12-08
+  The inside baseball on drafting the AI Personhood
+  Map post on the morning drive, and shipping it
+  before lunch.
+  Post: https://x.com/c4chaos/status/2130383851512119742
+  Clip: 4:37, script v1, 712 words. Subtitle:
+  THE INSIDE BASEBALL.
+
 - **[EP07 — CRYPTO FALLS LAST, DUMPS FIRST.](episodes/EP07-CRYPTO-FALLS-LAST-DUMPS-FIRST.md)** — 2026-12-03
   Crypto FUD, AI cracking cryptography, and who
   actually falls first when the math breaks.
@@ -90,6 +98,9 @@ Full index: [episodes/README.md](episodes/README.md)
 
 The written summaries as posted on X, plus announcements.
 Newest first.
+
+- **[EP08 — NO STAKES, NO PERSONHOOD.](posts/POSTS-EP08.md)** — 2026-12-08
+  Post: https://x.com/c4chaos/status/2130383851512119742
 
 - **[THE BOOTH IS NOW ON YOUTUBE.](posts/POSTS-YOUTUBE-PLAYLIST.md)** — 2026-12-05
   The YouTube playlist announcement: all seven episodes,
