@@ -236,3 +236,11 @@ dashes), posted ~11:29 AM PT with the clip attached,
 spice one pepper:
 https://x.com/c4chaos/status/2130383851512119742
 Day-7 judging Tue 2026-12-15 (internal).
+
+**2026-12-09 — EP08 on YouTube.**
+
+C4 uploaded EP08 to YouTube:
+https://youtu.be/dyJBpV5Qqr8
+Also in the CBB Audiocast playlist, which now
+carries all eight episodes. X remains the post of
+record; YouTube is the second listening home.

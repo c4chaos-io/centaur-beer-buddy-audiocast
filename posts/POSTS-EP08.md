@@ -8,6 +8,8 @@ Zero em dashes, spice one pepper, C4 posts.
 
 ## EP08 — 2026-12-08 — https://x.com/c4chaos/status/2130383851512119742
 
+YouTube: https://youtu.be/dyJBpV5Qqr8
+
 Draft v2 of record (3,200 chars / 551 words). Player clip v1 (4:37) attached. Hashtags and cc as in the text below.
 
 ```

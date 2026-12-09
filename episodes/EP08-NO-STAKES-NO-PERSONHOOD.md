@@ -2,6 +2,8 @@
 
 Subtitle (small caps, as posted): ᴛʜᴇ ɪɴꜱɪᴅᴇ ʙᴀꜱᴇʙᴀʟʟ ⚾️
 
+> 🎧 **Listen to the recording:** [Ep.08 player clip on X](https://x.com/c4chaos/status/2130383851512119742) · [Ep.08 on YouTube](https://youtu.be/dyJBpV5Qqr8) — the audio player movie lives on X and on YouTube. This repo archives the episode notes, the full script, and the gems.
+
 ## What happened
 
 The drive opened where it always opens: what is happening on X right now? A post by Aaron Sibarium caught C4's eye: a coalition statement against AI personhood, at stopaipersonhood.org. Staff from OpenAI and DeepMind had signed it. Nobody at Anthropic had.
@@ -30,6 +32,8 @@ Behind both posts there is a bigger piece, an essay with the same title, seeded 
   Posted 2026-12-08 ~11:29 AM PT, spice one pepper. Hashtags: #AI #AIConsciousness #CentaurBeerBuddies / #CBBAudiocast. cc: @Grok @mbauwens @vincefhorn @mvoltron @Skoorbkaz.
   Full text: [posts/POSTS-EP08.md](../posts/POSTS-EP08.md)
   The post it is about: https://x.com/c4chaos/status/2130366932830621915 (the AI Personhood Map post, shipped the same morning at 10:21 AM PT).
+
+- **YouTube:** https://youtu.be/dyJBpV5Qqr8 — also in the [CBB Audiocast playlist](https://youtube.com/playlist?list=PLRv_U07o9hOQ).
 
 - **Audio summary:** Fluffy narration, locked voice, telling it from his side of the windshield, with C4's lines carried as the snippet in a second voice.
   Script: `scripts/ep8-audio-summary-script-v1.txt` (712 words), opening on the Tuesday morning drive and ending on the shipped-before-lunch record. Audio 276s (4:36).

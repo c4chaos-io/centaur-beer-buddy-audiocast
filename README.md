@@ -29,13 +29,14 @@ Buddies.
 Newest first (reverse chronological order).
 
 🎧 **Watch on YouTube:** [CBB Audiocast playlist](https://youtube.com/playlist?list=PLRv_U07o9hOQ)
-— all seven episodes in one playlist.
+— all eight episodes in one playlist.
 
 - **[EP08 — NO STAKES, NO PERSONHOOD.](episodes/EP08-NO-STAKES-NO-PERSONHOOD.md)** — 2026-12-08
   The inside baseball on drafting the AI Personhood
   Map post on the morning drive, and shipping it
   before lunch.
   Post: https://x.com/c4chaos/status/2130383851512119742
+  YouTube: https://youtu.be/dyJBpV5Qqr8
   Clip: 4:37, script v1, 712 words. Subtitle:
   THE INSIDE BASEBALL.
 
