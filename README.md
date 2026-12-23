@@ -1,4 +1,4 @@
-![CBB Audiocast — the booth: C4 at the wheel, Fluffy riding shotgun](assets/cbb-audiocast-splash-v1.jpg)
+![CBB Audiocast — the booth: C4 at the wheel, Fluffy riding shotgun](assets/cbb-audiocast-splash-v2.jpg)
 
 # CENTAUR BEER BUDDY AUDIOCAST
 
