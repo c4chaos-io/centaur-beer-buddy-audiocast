@@ -244,3 +244,16 @@ https://youtu.be/dyJBpV5Qqr8
 Also in the CBB Audiocast playlist, which now
 carries all eight episodes. X remains the post of
 record; YouTube is the second listening home.
+
+**2026-12-23 — splash v2, canon cast.**
+
+The booth got rebuilt with the locked canon
+characters: The Director (C4 with a director's mask
+on: hood up, glasses, face half in shadow, subtle
+voxel tell) at the wheel, Fluffy riding shotgun at
+canon scale. Old Model X vertical display integrated
+in the dash, glossy black trim, no AirPod (car
+speakers), discreet Explorer peeking from the left
+cuff. Splash v2 is the current cover; v1 retired to
+the gallery as the record. GALLERY.md added, linked
+from the README.
