@@ -153,6 +153,12 @@ Method in full: [production-notes/METHOD.md](production-notes/METHOD.md)
 - Code: [code/README.md](code/README.md) — the player builders (MIT)
 - Licenses: [LICENSE.md](LICENSE.md) — the licensing map (three-layer split, adopted 2026-11-20)
 
+## Gallery
+
+The booth, then and now: [GALLERY.md](GALLERY.md) keeps
+the current splash, the retired original, and the
+player design still.
+
 ## Format in brief
 
 - Summaries, not recordings. No raw conversation audio is
